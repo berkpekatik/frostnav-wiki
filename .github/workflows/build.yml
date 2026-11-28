@@ -2,7 +2,8 @@ name: Build
 
 # Yalnızca kontrol: PR'larda (yönetim panelinden gelen düzenlemeler dahil) ve main'de build alınır.
 # Kırık link veya bozuk MDX varsa kontrol kırmızı olur ve PR birleşemez (main koruması "build" ister).
-# Yayını Cloudflare Workers Builds yapar (main'e her birleştirmede); burada Cloudflare token'ı yoktur.
+# main'deki yeşil build, Cloudflare deploy hook'unu çağırır. Workers Builds GitHub push olayını
+# almıyor; burada Cloudflare token'ı yoktur, yalnızca hook adresi secret'tadır.
 on:
   pull_request:
   push:
@@ -25,3 +26,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Yayınla
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          test -n "$DEPLOY_HOOK"
+          curl --fail-with-body -sS -X POST "$DEPLOY_HOOK" -o /dev/null
