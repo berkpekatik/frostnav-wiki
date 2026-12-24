@@ -1,0 +1,36 @@
+---
+title: "Sürüş Otomasyonu"
+sidebar_position: 6.5
+description: "Hıza göre sürüş modu seçin, dönüş hızını ve geri sayımı ayarlayın. Sürüş Hafızası ile nasıl çalıştığını öğrenin."
+---
+
+Her açılışta aynı modu istiyorsanız [Sürüş Hafızası](./memory-mode.mdx) kullanın. Hızınıza göre Eco, Normal veya Sport arasında geçiş yapmak için **Sürüş Otomasyonu**'nu açın. Otomasyon açıkken Sürüş Hafızası'ndaki mod kartları soluk görünür ve kayıtlı mod uygulanmaz.
+
+## Bir profil hazırlayın
+
+1. Araç park halindeyken **Sürüş Otomasyonu** bölümünü açın. Menüde yoksa [Ayarlar → Menüyü düzenle](./settings.mdx#menuyu-duzenle) bölümünden ekleyin.
+2. Bir profil seçin veya **+ Yeni** düğmesine dokunun. İlk aralık 0 km/sa ile başlar. **+ Kural ekle** ile bir profilde en fazla altı aralık tanımlayabilirsiniz.
+3. Modu değiştirmek için kural kartına dokunun. **Serbest** seçerseniz o aralıkta FrostNav modu değiştirmez.
+4. Karttaki **−** ve **+** ile geçiş hızını 5 km/sa adımlarla ayarlayın. Hız şeridindeki **↓** işaretine dokunup dönüş hızını seçin. **Geri dönme** seçeneği o eşikteki otomatik dönüşü kapatır.
+5. Üstteki anahtarı açın. Kontak açıkken kuralları değiştirirseniz araç mevcut modunda kalır. Yeni kurallar bir sonraki eşik geçişinde devreye girer.
+
+### Neden iki farklı hız var?
+
+Örneğin ilk kartı **Eco**, ikinci kartı **60 km/sa · Normal**, dönüşü **55 km/sa altı** yapın. 60 km/sa hıza ulaşınca Normal'e geçiş başlar. Geçişten sonra 58 km/sa hıza düşerseniz Normal korunur. Eco'ya dönüş için hızın 55 km/sa altına inmesi gerekir. İki otomatik mod değişimi arasında en az 15 saniye geçer.
+
+## Geçiş bildirimini ayarlayın
+
+- **Geçiş öncesi bildirim** varsayılan olarak 3 saniyedir. 1–10 saniye seçerseniz geri sayım sırasında **İptal** o geçişi durdurur. Hız koşulu ortadan kalkarsa geri sayım kendiliğinden iptal olur.
+- **0 saniye** bildirim kartını kapatır. Üst aralığa geçiş için hızın en az 2 saniye o aralıkta, geri dönüş için 5 saniye dönüş hızının altında kalması gerekir.
+- **Bildirim kartı konumu** bölümündeki dokuz yerden birine dokunun. Kart 3 saniye görünür. Göstergeleri ve uyarıları kapatmayan bir yer seçin.
+- **Aracın sürüş modu ekranını kapat** seçeneği, aracın mod değişiminde açtığı tam ekran animasyonu kapatır. Animasyon kısa süre görünebilir.
+
+## Mod neden değişmedi?
+
+| Ekrandaki durum | Ne anlama gelir? |
+|---|---|
+| Kontak bekleniyor | Otomasyon aracın çalışmasını bekliyor. [Arka planda çalış](./settings.mdx) ayarını kontrol edin. |
+| Elle değiştirildi, otomasyon duraklatıldı | Elle mod seçtiğinizde otomasyon bir sonraki kontağa kadar duraklar. Serbest aralıkta Eco, Normal veya Sport seçebilirsiniz. Arazi modları otomasyonu her zaman duraklatır. |
+| Araç kabul etmedi | FrostNav geçişi tekrar denedi, ancak araç önceki modda kaldı. Aracınızın seçtiğiniz modu desteklediğini kontrol edin. |
+
+Sabit başlangıç moduna dönmek için **Sürüş Otomasyonu** anahtarını kapatın ve [Sürüş Hafızası](./memory-mode.mdx) seçiminizi kontrol edin.

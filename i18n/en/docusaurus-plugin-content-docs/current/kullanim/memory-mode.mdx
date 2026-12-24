@@ -36,15 +36,9 @@ Eco, Normal, and Sport appear first. Check "4x4 modes" to also show Snow, Mud, O
 
 ## What happens when the car starts?
 
-1. You start the car.
-2. When the car reaches the running state, the app sets the saved mode.
-3. This happens each time you start the car.
+**None** leaves the mode unchanged. Any mode you select, including Eco, is applied again on the next start. If you selected Eco in an older version and it does not apply at startup, select Eco again.
 
-:::note
-
-If "None" or "Eco" is selected, the app does not set the mode when the car starts. If you touch the "Eco" button, the app sets Eco once, immediately.
-
-:::
+[Drive Automation](./drive-automation.mdx) skips the startup mode and dims the mode cards while enabled. Turn it off before choosing a fixed mode.
 
 ## Stop the automatic change
 
@@ -58,13 +52,14 @@ Below the modes, "Features to disable at startup" is shown. The features you mar
 | Card | What turns off |
 |---|---|
 | Automatic engine stop | Automatic engine stop. |
-| Speed limiter | The speed limiter. |
+| Speed limit warning | The speed limit warning. |
 | Lane departure warning | Lane departure warning. |
 | Lane keeping assistance | Lane keeping assistance. |
 | Forward collision warning | Forward collision warning. |
 | Automatic emergency braking | Automatic emergency braking. |
 | CPD (child presence detection) | In-car child detection. It depends on the hardware and the software. It may not work on every model. |
-| Rear Window Child Lock | The rear-window child lock. |
+
+**Rear Window Child Lock** works separately. When selected, FrostNav locks the rear window switches at startup.
 
 1. Touch a card. The card is marked.
 2. Touch the card again to clear the mark.

@@ -32,23 +32,32 @@ Otomasyonun kontakla çalışması için [Ayarlar](./settings.mdx) ekranında "A
 
 ## Kurallar
 
-"Otomasyon kuralları" üç gruba ayrılır.
+Görünen gruplar araç ekranına ve donanıma göre değişir.
 
 | Grup | Kurallar |
 |---|---|
 | Sürücü Tarafı | Sürücü koltuk ısıtma, sürücü koltuk havalandırma. |
 | Yolcu Tarafı | Yolcu koltuk ısıtma, yolcu koltuk havalandırma. |
 | Cam & Direksiyon | Direksiyon ısıtma, ön cam ısıtma, arka cam ve ayna ısıtma, klima (AUTO). |
+| Arka Koltuklar | Tiggo 8 ekran düzeninde, donanım destekliyorsa arka sol ve arka sağ koltuk ısıtmasını ayrı ayarlayın. |
 
 ## Bir kuralı ayarlayın
 
 1. Kural kartındaki anahtarı açın.
-2. Süre sürgüsünü ayarlayın. 0 dakika "Otomatik kapatılmaz (sürekli açık)" demektir. 1–30 dakika "Kontaktan … dakika sonra kapatılır" demektir.
+2. **Açılış** süresi tam kontaktan itibaren sayılır. **Kapanış** süresi ise özellik açılınca başlar. **Sürekli** seçerseniz otomasyon özelliği süre sonunda kapatmaz.
 3. Sıcaklık çipine dokunun. Karşılaştırma sırayla değişir: altındayken, ve altındayken, üzerindeyken, ve üzerindeyken. Çipte işaret &lt;, ≤, &gt; veya ≥ olarak görünür.
 4. Sıcaklık sürgüsü eşiği ayarlar. Aralık −20°C ile 40°C arasındadır.
 5. Koltuk ısıtma ve havalandırmada "Seviye" sürgüsü vardır. Seviye 1, 2 veya 3 olur. Seviye yalnızca kural açıkken görünür.
 
 Örnek: sürücü koltuk ısıtmayı "5°C altındayken aç" ve seviye 2 yapın. Dış ortam 5°C altına inince koltuk ısıtması 2. seviyede açılır.
+
+Ön cam için **Fan** cama hava üfler. **Rezistans** yalnızca ısıtmalı ön camı olan araçlarda çalışır.
+
+## Kısa mola beklemesi
+
+Örneğin ısıtma çalıştıktan kısa süre sonra aracı durdurup tekrar çalıştırırsanız aynı kural yeniden devreye girebilir. **Kısa mola beklemesi** için bir süre seçtiğinizde, son çalışmadan itibaren bu süre içinde yeniden kontak açarsanız otomasyon o sürüşü atlar. Her çalıştırmada kuralları değerlendirmek için **Kapalı**'yı seçin.
+
+[Telefondan kural düzenlemek](./mobile.mdx#arac) için araçla bağlantı kurun ve **Araç → Araçtaki FrostNav → Konfor otomasyonu** bölümünü açın.
 
 ## Isıtma ve havalandırma çakışması
 
@@ -70,6 +79,6 @@ Siz aracı çalıştırdıktan sonra ilgili özelliği araç ekranından kapatı
 | Dış ortam görünmüyor | Kontak açıkken bekleyin. Termometre bağlı değilse bu araçta dış sıcaklık okunamıyor olabilir. |
 | Kural açılmıyor | Önce "Otomasyonu çalıştır" anahtarını açın. Isıtma ve havalandırma eşikleri çakışıyorsa eşikleri ayırın. |
 | Koltuk veya cam tepki vermiyor | Bu donanım araçta olmayabilir. Kontağın açık olduğundan emin olun. |
-| Özellik hemen kapanıyor | Süre sürgüsü 0 değilse özellik, kontaktan seçilen dakika sonra kapanır. Sürekli açık kalsın istiyorsanız süreyi 0 yapın. |
+| Özellik erken kapanıyor | Kuraldaki Kapanış süresini kontrol edin. Sayaç özellik açılınca başlar. |
 
 [Kullanım rehberine dönün](./index.mdx)

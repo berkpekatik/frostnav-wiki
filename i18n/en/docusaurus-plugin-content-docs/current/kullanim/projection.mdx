@@ -89,9 +89,24 @@ If notification access is off, the app shows "Enable notification access for Fro
 
 ## Yandex → Cluster
 
+When your installed Yandex Maps version provides a separate cluster view, FrostNav opens it. Map projection and the guidance card below have separate settings.
+
 - **On:** The app reads Yandex Maps guidance. During guidance it shows the maneuver and ETA card on the cluster. It does not cover the left quarter of the home screen.
 - **Off:** The cluster navigation summary is off.
 
 The FrostNav accessibility service must be on. If it is off, the app shows "Enable the FrostNav accessibility service first."
 
 "Yandex card position" uses the same sliders as the Google Maps card: Horizontal (X), Vertical (Y), Size, and Reset. The same three card styles are available here.
+
+## Windshield HUD navigation {#hud}
+
+If your vehicle has a built-in head-up display, use **Instrument display → Windshield HUD navigation** to send directions to it. The card disappears when the vehicle reports that it has no HUD.
+
+1. Turn on **Show directions on HUD**. Use **Open notification access** to grant FrostNav access.
+2. For **Navigation source**, choose Google Maps, Yandex Maps / Navigator or **Automatic**. Automatic follows the most recently updated active route.
+3. While parked, tap **Test built-in HUD guidance for 10 seconds**. The vehicle controls the position and appearance.
+4. Start guidance in your map app. If distance or road names are missing with Yandex Maps in front, use **Open accessibility settings** to check the FrostNav service. Turn arrows come from guidance notifications.
+
+### Missing turn arrow on the cluster card
+
+The **Launcher glass** design needs active guidance and maneuver data to show the arrow. Start a route in Google Maps or Yandex and check notification access for FrostNav. For Yandex, also check the accessibility service.

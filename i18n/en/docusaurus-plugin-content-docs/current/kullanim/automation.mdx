@@ -32,23 +32,32 @@ So automation can run when the ignition turns on, keep "Run in the background" O
 
 ## Rules
 
-"Automation rules" are split into three groups.
+Available groups depend on the screen and vehicle equipment.
 
 | Group | Rules |
 |---|---|
 | Driver Side | Driver seat heat, driver seat ventilation. |
 | Passenger Side | Passenger seat heat, passenger seat ventilation. |
 | Glass & Steering | Steering-wheel heat, windshield heat, rear window and mirror heat, climate (AUTO). |
+| Rear Seats | On the Tiggo 8 screen layout, set the left and right rear seat heaters separately if fitted. |
 
 ## Set a rule
 
 1. Turn on the switch on the rule card.
-2. Set the time slider. 0 minutes means "Do not auto shut off (continuous)". 1–30 minutes means "Auto shut off … min after ignition".
+2. **Start** counts from ignition on. **Stop** counts from the moment the feature turns on. **Continuous** leaves it on without a timer.
 3. Touch the temperature chip. The comparison changes in order: below, at or below, above, at or above. The chip shows &lt;, ≤, &gt;, or ≥.
 4. The temperature slider sets the threshold. The range is −20°C to 40°C.
 5. Seat heat and ventilation also have a "Level" slider. The level is 1, 2, or 3. The level appears only while the rule is on.
 
 Example: set driver seat heat to turn on below 5°C, at level 2. When the outside temperature falls below 5°C, seat heat turns on at level 2.
+
+For the windshield, **Fan** directs air at the glass. **Heater** requires a heated windshield.
+
+## Short-stop cooldown
+
+If you restart the car soon after heating ran, the same rule could run again. Set **Short-stop cooldown** to skip automation on that drive if you restart within the selected time since the last run. Choose **Off** to evaluate rules on every restart.
+
+To [edit rules on your phone](./mobile.mdx#arac), connect to the vehicle and open **Car → FrostNav in the car → Comfort automation**.
 
 ## Heat and ventilation conflict
 
@@ -70,6 +79,6 @@ If you turn the related function off on the vehicle screen after the car has sta
 | Outside temperature is missing | Wait with the ignition on. If the thermometer is not connected, this car may not report the outside temperature. |
 | A rule will not turn on | Turn on "Run automation" first. If heat and ventilation thresholds overlap, separate them. |
 | The seat or the glass does not respond | This hardware may not be on the car. Make sure the ignition is on. |
-| The function turns off quickly | If the time slider is not 0, the function turns off that many minutes after ignition. Set the time to 0 if you want it to stay on. |
+| A feature stops early | Check the Stop timer. It starts when the feature turns on. |
 
 [Back to the usage guide](./index.mdx)

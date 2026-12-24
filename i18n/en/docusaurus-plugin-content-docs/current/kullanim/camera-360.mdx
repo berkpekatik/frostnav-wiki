@@ -39,14 +39,12 @@ Pick only one of the two automatic recordings. In-car recording and USB auto rec
 
 If you record while CarPlay or Android Auto is on, keep the resolution low. If the screen still lags, do not record while either is on.
 
-### Does camera recording harm the car? {#araca-etkisi}
+### When are cameras in use? {#araca-etkisi}
 
-No. Recording takes the image from the car's own camera system and writes it to storage:
+Recording saves footage from the car's cameras to the selected storage. Live preview, recording, turn-signal views and parking photos can all use the cameras.
 
-- No command is sent to the car or the gearbox, the camera software is not changed, and no permanent fault code appears at the service.
-- The cameras do not turn on by themselves. They are used only when you start live preview or recording.
-- Automatic recording, the turn-signal camera and park photo are off by default. Automatic recording runs only if you turn it on, and only while the ignition is on.
-- A fisheye image in recordings is normal. "Dewarp" applies only to the live preview.
+- Automatic recording, turn-signal views and parking photos are off by default. Automatic recording requires both the setting and the ignition to be on.
+- Preview correction affects the preview only. For video, see [Flat view in recording](#gelismis-ayarlar).
 
 ## While recording is on {#kayit-acikken}
 
@@ -87,12 +85,13 @@ The on-screen estimate line calculates this for your own stick.
 1. Open the FrostNav app.
 2. Touch "Camera 360" in the side menu.
 3. The first time, an early access notice appears. Read it and touch "I accept" to continue. It is asked only once.
-4. The screen says "Choose a mode". There are four cards and the turn-signal camera setting below them.
+4. Choose an action on the **Choose a mode** screen.
 
 | Card | What it does |
 |---|---|
 | Live Preview | Watches the four cameras live. |
-| USB Recording | Records the four cameras to a USB stick as MP4. |
+| USB Recording | Records MP4 files to USB using the selected layout. |
+| [Advanced Settings](#gelismis-ayarlar) | Choose cameras, recording layout and cleanup options. |
 | In-Car Recording | Records automatically to in-car storage when the ignition is on. |
 | Viewer | Plays clips, copies them to USB or deletes them. |
 
@@ -116,7 +115,7 @@ If there is no signal, the screen says "No signal · retrying". If the car's own
 3. Under "Recording Settings", choose a "Resolution": HD (1280×800, most detail), 960×600 (balanced) or 640×400 (smallest file).
 4. "Start Recording" starts recording. "Stop Recording" ends it.
 
-The four cameras are written into one mosaic MP4. Files are saved to the app folder on the stick as 3-minute clips.
+USB recordings are saved in three-minute clips. The layout determines the number of files.
 
 ### Automatic USB recording with ignition
 
@@ -125,6 +124,25 @@ The four cameras are written into one mosaic MP4. Files are saved to the app fol
 3. As the stick fills, the oldest clips are deleted. When no clip is left to delete, the status becomes "USB is full" and recording stops.
 
 If you stop automatic recording with "Stop Recording", it does not restart for that drive. It starts again at the next ignition.
+
+## Advanced Settings {#gelismis-ayarlar}
+
+To record only the front camera, go to **Camera 360 → Advanced Settings → USB recording layout → Separate files**. Under **Cameras to record**, leave only **Front** selected. Return to **USB Recording** and start recording.
+
+Stop recording before changing the layout. Recording options are locked while recording, but you can still change cleanup settings.
+
+| Setting | When to use it |
+|---|---|
+| Single canvas | All four views share one MP4 file. The [storage estimates](#usb-bellek) above use this layout. |
+| Separate files | Each selected camera records its own MP4. For example, front and rear together in HD use about 120 MB per minute. |
+| Recording frame rate | 15 fps reduces processor load. 25 fps looks smoother but can cause stuttering during navigation. |
+| Recording processing | CPU processes the frames on the processor. GPU shares graphics hardware with the display. If GPU setup fails, recording falls back to CPU. |
+| Flat view in recording | Reduces fisheye distortion. Requires GPU and takes effect on the next recording. |
+| Camera fast read | Changing it restarts the cameras. Leave it off if the picture becomes distorted. |
+
+### How much footage gets deleted?
+
+Choose separately for USB and in-car storage. **Clip by clip** removes the oldest clips as needed. Selecting **10, 20 or 30 minutes** can remove several old clips to make room for that much new footage. The target is capped at half of USB capacity or half of the in-car recording space. [Export important clips](#izleme-ekrani) first.
 
 ## In-Car Recording {#arac-ici-kayit}
 
@@ -143,7 +161,7 @@ The four cameras are saved into one mosaic file at 960×600, as 3-minute clips.
 
 - At least 2 GB of free space is always kept on the device.
 - Recording space = free space + clips − 2 GB. The bar on the screen shows clips, other files, the 2 GB reserve and the space open for recording.
-- When free space nears the 2 GB reserve, the oldest clip is deleted. Deleting stops once there is room. Clips are not deleted by date.
+- When free space approaches the 2 GB reserve, the oldest clips are deleted according to your [cleanup setting](#gelismis-ayarlar).
 - In-car storage is limited. Copy clips you want to keep to USB with the [Viewer](#izleme-ekrani).
 
 For automatic recording, keep "Run in the background" On in [Settings](./settings.mdx).

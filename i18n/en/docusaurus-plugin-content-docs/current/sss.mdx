@@ -122,10 +122,9 @@ FrostNav has no setting that turns it off.
 
 ### Where do I install Yandex or Google Maps? Does it show on the instrument cluster? {#harita-kurulumu}
 
-Map apps are installed separately: with the "Install market app" option in the web installer, or with Server mode on the
-[Apps](./kullanim/apps.mdx) screen.
+Install your map through [Setup Assistant](./kullanim/setup.mdx) on first launch or from [Apps → Store](./kullanim/apps.mdx) later. You can also use “Install market app” in the web installer.
 
-Turn on projection on FrostNav's [Projection](./kullanim/projection.mdx) screen.
+Turn on projection on FrostNav's [Instrument display](./kullanim/projection.mdx) screen.
 For Google Maps, cluster cards appear when notification access is on. Yandex needs the FrostNav accessibility service.
 
 ### How do I open a WhatsApp location on the map? {#whatsapp-konum}
@@ -135,8 +134,7 @@ The phone and the car must be on the same Wi‑Fi network.
 
 ### How do I send a file or link from my phone to the car? {#dosya-gonderme}
 
-The phone and the car must be on the same Wi‑Fi network. Start the server on the [Transfer](./kullanim/web-server.mdx) screen,
-then open the address shown or scan the QR code. The port is always `7462` (example: `http://192.168.1.20:7462`).
+Join the same Wi-Fi network as the car. In [Transfer](./kullanim/web-server.mdx), choose **Start connection → Connect via browser**. Scan with the phone camera or enter the displayed address in a browser. For pairing, scan the code under **Phone app** with [FrostNav Mobile](./kullanim/mobile.mdx).
 
 - Files go to the car's Downloads folder. APK files get an install button.
 - `http`, `https`, `geo` and `google.navigation` links open. `javascript`, `file`, `data` and `content` links are blocked.
@@ -172,12 +170,14 @@ To connect: refresh with Wi‑Fi on, touch the network, enter the password and t
 (Eco, Normal, Sport; with "4x4 modes" on also Snow, Mud, Offroad, Sand). The default is "None", which changes nothing.
 "Run in the background" must be On in [Settings](./kullanim/settings.mdx).
 
+If the mode cards are dimmed, check [Drive Automation](./kullanim/drive-automation.mdx). Speed-based switching takes priority over the saved startup mode.
+
 ### Can I record with the car cameras? Why does the screen lag while recording? {#kamera-kayit}
 
 Yes. [Camera 360](./kullanim/camera-360.mdx) shows the four cameras live and records to a FAT32 USB stick or internal storage.
 Not every model has cameras.
 
-At the top resolution a recording takes about 60 MB per minute. If the screen lags:
+HD uses about 60 MB per minute per file. With **Separate files** in [Advanced Settings](./kullanim/camera-360.mdx#gelismis-ayarlar), multiply this by the number of selected cameras. If the screen lags, try these steps.
 
 - Stop recording, or switch to 960×600 or 640×400.
 - Turn off "Flat view" for the turn-signal camera if it is on.

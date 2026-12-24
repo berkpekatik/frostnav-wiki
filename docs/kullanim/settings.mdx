@@ -1,10 +1,10 @@
 ---
 title: "Ayarlar"
 sidebar_position: 9
-description: "FrostNav ayarları: tam ekran ana sayfa, ekrandaki geri tuşu, tema, arka planda çalışma, dil, araç görseli ve teknik ayrıntılar."
+description: "FrostNav menüsünü düzenleyin, başlangıç ayarlarını değiştirin, Hakkında ekranından sürüm ve izinleri kontrol edin."
 ---
 
-Bu sayfa her ayarı ve ayarı açınca veya kapatınca ne olduğunu açıklar.
+İlk ayarları baştan yapmak için [Kurulum Asistanı](./setup.mdx) rehberini izleyin.
 
 ## Ekranı açın
 
@@ -84,23 +84,17 @@ Bu çubuk Overlay iznine ihtiyaç duyar. Yükleyici bu izni verir.
 
 ## Menüyü düzenle {#menuyu-duzenle}
 
-FrostNav ilk açıldığında "FrostNav'da neleri kullanmak istersin?" diye sorar. Seçtiğiniz bölümler yan menüde görünür.
-Uygulamalar, Wi-Fi, Aktar ve Ayarlar her zaman görünür. Bu seçim hiçbir ayarı kapatmaz; yalnızca menüyü sadeleştirir.
+Bir bölüm eksikse **Ayarlar → Menüyü düzenle** yolunu izleyin. İstediğiniz satırı açıp **Menüyü kaydet** düğmesine dokunun. Bir bölümü gizlediğinizde ayarları korunur. Çalışan bir otomasyonu durdurmak için kendi ekranındaki anahtarı kapatın.
 
-| Kart | Menüye eklenenler |
+**Sabit menüler** Wi-Fi, Uygulamalar, Aktar, Gösterge ekranı, Sürüş Hafızası, Ana ekran ve Ayarlar'dır.
+
+| Grup | Ayrı ayrı seçebileceğiniz bölümler |
 |---|---|
-| Aracınıza Özel Launcher | [Tam ekran ana sayfa](./launcher-mode.mdx) |
-| Harita ve gösterge | [Gösterge ekranı](./projection.mdx), [Bölünmüş ekran](./split-screen.mdx) |
-| Müzik ve ses | [Ses ayarları](./equalizer.mdx) |
-| Karşılama | [Karşılama](./welcome-sound.mdx) |
-| Otomasyon | [Otomasyon](./automation.mdx), [Cam tavan](./sunroof.mdx) |
-| Hafıza modu | [Sürüş Hafızası](./memory-mode.mdx) |
-| Kamera ve güvenlik | [Kamera 360](./camera-360.mdx), [Yüz tanıma](./face-recognition.mdx) |
-| Teknik | [Araç bilgileri](./vehicle-info.mdx) |
+| Ekran ve ses | [Bölünmüş Ekran](./split-screen.mdx), [Ses ayarları](./equalizer.mdx), [Karşılama](./welcome-sound.mdx) ve desteklenen ekranlarda [Arka Plan](./wallpaper.mdx) |
+| Araç ve otomasyon | [Araç bilgileri](./vehicle-info.mdx), [Klima otomasyonu](./automation.mdx), [Cam Tavan](./sunroof.mdx), [Sürüş Otomasyonu](./drive-automation.mdx) |
+| Diğer menüler | [Kamera 360](./camera-360.mdx), [Yüz Tanıma](./face-recognition.mdx), [Dosyalar](./files.mdx), [Hakkında](#hakkinda) |
 
-"Atla, hepsini göster" tüm bölümleri açar. Launcher kartını seçtiyseniz ardından aracın ana ekran tuşunun FrostNav ana sayfasını açıp açmayacağı sorulur.
-
-Seçimi sonra değiştirmek için **Ayarlar > Menüyü düzenle** düğmesine dokunun.
+Dil, harita, araç modeli ve başlangıç tercihlerini birlikte gözden geçirmek için **Kurulum Asistanı → Kurulumu yeniden başlat** yolunu kullanın. [Kurulum Asistanı adımlarına bakın](./setup.mdx).
 
 ## iFlytek döngü düzeltmesi {#iflytek-dongu}
 
@@ -150,9 +144,13 @@ Aracın ana ekranı bir an yeniden başlar; sistem ikonları ve konumları korun
 Servise giderken sonradan yüklediğiniz uygulamaları ve FrostNav'ı silmeden gizler. Uygulamalar, şifrenizin yazılı olduğu USB bellek takılınca geri gelir.
 Adımlar için [Servis modu](./service-mode.mdx) sayfasına bakın.
 
-## Teknik ayrıntılar
+## Hakkında {#hakkinda}
 
-"Teknik ayrıntıları göster" düğmesine dokunun. Aynı düğme açıkken "Teknik ayrıntıları gizle" olur.
+Sol menüden **Hakkında**'yı açın. Menüde yoksa [Diğer menüler](#menuyu-duzenle) grubundan ekleyin.
+
+- Sürüm kartında kurulu sürümü ve güncelleme durumunu görün. **Güncelle** düğmesi [Uygulamalar](./apps.mdx) ekranını açar.
+- **Yenilikler** son değişiklikleri gösterir. Eski sürümler için **Tüm sürüm notları**'na dokunun.
+- **Katkıda bulunanlar** listesi yüklenmezse internet bağlantısını kontrol edip **Yenile**'ye dokunun.
 
 ### Uygulama izinleri
 
@@ -163,9 +161,3 @@ Adımlar için [Servis modu](./service-mode.mdx) sayfasına bakın.
 - Sarı: yalnızca izin bayrağı okundu.
 
 Bu test sistem ayarı yazmaz, paket silmez, kamera açmaz ve Wi-Fi değiştirmez.
-
-### Uygulama Hakkında
-
-- **Versiyon:** Mevcut versiyonu ve güncel versiyonu gösterir.
-- **Kurulum:** Uygulamanın `https://frostnav.com` adresinden ücretsiz olduğunu gösterir.
-- **Güncelleme Notları:** Her sürümdeki değişiklikleri gösterir.

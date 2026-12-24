@@ -6,7 +6,7 @@ description: "FrostNav telefon uygulaması: aracı eşleştirme, depo ve yolculu
 
 FrostNav'ın telefon uygulaması, araçtaki FrostNav'ın yanında durur. Depoyu, kilometreyi ve yolculukları telefonda görürsünüz. Aynı Wi-Fi'deyken bir linki veya uygulamayı araç ekranında açarsınız. Telefonun konumunu araca verebilirsiniz.
 
-Telefon araca uzaktan komut vermez. Kontağı, kilidi, klimayı veya cam tavanı telefondan açmazsınız. Araç ekranı yalnızca okunur. Orada "Bu ekran yalnızca okur. Araca komut göndermez." yazar.
+Araçla bağlantı kurduğunuzda telefondan konfor kurallarını düzenleyebilirsiniz. Bu kuralları seçtiğiniz koşullar oluştuğunda araçtaki FrostNav çalıştırır.
 
 Özelliklerin çoğu Premium abonelik ister. Abonelik yoksa uygulama "Premium abonelik gerekli" der. O zaman yalnızca profilinizi görür, çıkış yapar veya hesabınızı silersiniz.
 
@@ -21,24 +21,25 @@ Telefon araca uzaktan komut vermez. Kontağı, kilidi, klimayı veya cam tavanı
 - Uygulamaya ilk kez giriş yapanlara 3 gün deneme hediye edilir.
 - Premium aylık veya yıllık alınır. [Üye panelinde](https://platform.frostnav.com/) giriş yapın ve Mobil uygulama sayfasını açın. Otomatik yenilenmez.
 
-## Alttaki üç sekme
+## Alttaki dört sekme
 
 | Sekme | Ne işe yarar? |
 |---|---|
 | Anasayfa | Depo, menzil, kilometre, son yolculuk, bakım uyarısı ve park yeri. |
+| Araç | Araçlarım, GPS Link, konfor kuralları, Ev ve İş, ayar yedeği. |
 | Uygulama | Aynı ağdaki araçta bir link, harita veya video açmak. Kısayol ve APK. |
-| Profil | Hesap, araç, GPS Link, davranış ayarları ve yedek. |
+| Profil | Hesap, abonelik, dil ve telefon verilerinin yedeği. |
 
 ## Aracı eşleştirin
 
 Telefon ve araç aynı ağda olmalıdır. Telefonu aracın Wi-Fi ağına veya hotspot'una bağlayın.
 
-1. Araçta FrostNav'ı açın. [Aktar](./web-server.mdx) ekranını açın. Eşleşme QR'ı, araç adresi ve anahtar orada görünür.
+1. Araçta [Aktar](./web-server.mdx) ekranını açın. **Bağlantıyı başlat** düğmesine dokunup **Telefon uygulaması** sekmesini seçin.
 2. Telefonda "Aracı eşleştir" düğmesine dokunun.
 3. QR'ı okutun. Olmazsa adresi ve anahtarı elle yazın. Anahtar 32 karakterdir.
 4. "Eşleştir" düğmesine dokunun. "Eşleşiyor…" yazısını bekleyin.
 
-Telefonun eşleşme adımı hâlâ "Web Yönetimi" diyebilir. Araçtaki menü adı Aktar'dır. QR aynı ekrandadır.
+QR kod tarayıcıda bir sayfa açıyorsa **Telefon uygulaması** kodunu FrostNav Mobil içinden okutun.
 
 Anahtar uymazsa uygulama "Anahtar 32 onaltılık karakter olmalı." veya anahtarın yanlış olduğunu söyler. QR FrostNav kodu değilse "Bu QR bir FrostNav eşleşme kodu değil." yazar. Şase başka bir araca aitse "Bu araç başka bir şaseye ait." yazar.
 
@@ -83,7 +84,7 @@ Anasayfadaki kartta kalan süre görünür. Süre geçerse kart ne kadar geçti�
 
 GPS Link, telefonun konumunu araca gönderir. Garajda veya tünelde araç kendi konumunu bulamazsa işe yarar.
 
-1. Profilde "GPS Link" satırına dokunun.
+1. **Araç** sekmesinde **GPS Link** satırına dokunun.
 2. Konum iznini verin. Telefonun konum servisi açık olmalıdır.
 3. Gönderimi açın. Durum "Canlı gönderiliyor" olunca araç konumu alıyordur.
 
@@ -95,11 +96,19 @@ Araç eşleşmesi GPS Link için de kullanılır. Adres veya anahtar değişirse
 
 Telefonun ana ekranına FrostNav widget'ı ekleyebilirsiniz. Araç yoksa "Araç ekle" yazar. Varsa son yolculuğu gösterir. GPS Link için "QR ile bağla", "Aç" ve "Kapat" vardır.
 
+## Araç sekmesi {#arac}
+
+**Araç** sekmesinde **Araçlarım** ve **Araçtaki FrostNav** bölümlerini bulabilirsiniz.
+
+- **[Konfor otomasyonu](./automation.mdx)** ile araç bağlıyken dış sıcaklığı ve kural durumlarını görün. Kuralı düzenledikten sonra **Araca kaydedildi** mesajını kontrol edin. Araç sürümü bu işlemi desteklemiyorsa araçtaki FrostNav'ı güncelleyin.
+- **Ev ve İş** için mevcut konumunuzu kaydedin, adres arayın veya haritada bir nokta seçin. Araç bağlı değilse değişiklik telefonda bekler ve bağlantı kurulunca [navigasyon kartına](./launcher-mode.mdx#ev-is) gönderilir.
+- **Hatırlatıcılar** ve desteklenen ekranlarda [Duvar kağıtları](./wallpaper.mdx) da bu bölümde bulunur.
+- **Araçlarım:** Birden fazla araç olabilir. Adını değiştirir veya silersiniz. Şase, model ve depo litresini buradan görürsünüz. Depo litresi, yakıt yüzdesinden tahmini litre hesabına yarar. Harcanan yakıtın yerine geçmez.
+- **Davranış ayarları:** Araçtaki birkaç anahtarı telefondan değiştirirsiniz. Örnek: güç kapanınca yansıtmayı kapatmak, açılışta servisi başlatmak, Google Maps yol tarifinde göstergeyi açmak. "Tüm ayarlar" geri kalanını listeler. Bazı satırlar "Aracın kendi ekranından değişir." der. Onlar salt okunurdur.
+- **Ayar yedeği:** Cam tavan, klima ve hafıza modu kurallarını hesaba kaydeder. "Şimdi yedekle" araçtakini alır. "Araca geri yükle" yedeği araca yazar. Yedek yoksa "Önce bir yedek al." der. Güvenlik özelliği kapanacaksa uygulama uyarır. Devam etmek için "Sorumluluk bende, geri yükle" dersiniz.
+
 ## Profil
 
-- **Araçlarım:** Birden fazla araç olabilir. Adını değiştirir veya silersiniz. Şase, model ve depo litresini buradan görürsünüz. Depo litresi, yakıt yüzdesinden tahmini litre hesabına yarar. Harcanan yakıtın yerine geçmez.
-- **FrostNav Davranış Ayarları:** Araçtaki birkaç anahtarı telefondan değiştirirsiniz. Örnek: güç kapanınca yansıtmayı kapatmak, açılışta servisi başlatmak, Google Maps yol tarifinde göstergeyi açmak. "Tüm ayarlar" geri kalanını listeler. Bazı satırlar "Aracın kendi ekranından değişir." der. Onlar salt okunurdur.
-- **Ayar yedeği:** Cam tavan, klima ve hafıza modu kurallarını hesaba kaydeder. "Şimdi yedekle" araçtakini alır. "Araca geri yükle" yedeği araca yazar. Yedek yoksa "Önce bir yedek al." der. Güvenlik özelliği kapanacaksa uygulama uyarır. Devam etmek için "Sorumluluk bende, geri yükle" dersiniz.
 - **Dil:** Türkçe veya English.
 - **Veri yedeği:** "Veritabanını dışa aktar" telefonunuzdaki yolculuk ve bakım verisinin .db dosyasını kaydeder. "Yedekten geri yükle" o dosyayı geri getirir. Başka bir dosya seçerseniz "Bu dosya bir FrostNav yedeği değil" der. İşlem bozulursa mevcut veri korunur.
 - **Hesap:** Premium'un bitişini, çıkışı ve hesap silmeyi burada görürsünüz.

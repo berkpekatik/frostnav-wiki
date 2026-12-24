@@ -1,32 +1,23 @@
 ---
-title: "Web Server"
+title: "Transfer"
 sidebar_position: 5
-description: "How to start the FrostNav web server, open its page from a phone or PC, upload files, open links, and send text to the car."
+description: "Send files and links from a browser or pair the FrostNav mobile app with the car."
 ---
 
-The web server lets you control the car from a phone or a PC. You open a web page on your device. The page has three sections: Files, Open link, and Keyboard.
+Connect your phone or computer to the same [Wi-Fi network](./wifi.mdx) as the car or to the car's hotspot. In the car, tap **Transfer → Start connection**. Choose the QR code for the task.
 
-## Requirements
+| Task | Select in the car | How to scan |
+|---|---|---|
+| Send files, open links or type text | **Connect via browser** | Use the phone camera. On a computer, enter the address shown in the car into a browser. |
+| View trips or use GPS Link | **Phone app** | Open **Pair your car** in the [FrostNav mobile app](./mobile.mdx). |
 
-- The car and your device must use the same Wi-Fi network. See [Wi-Fi screen](./wifi.mdx).
-- Any web browser works on your device.
+If the QR code is missing, check the network and make sure the connection is running. **Create new code** means phones paired with the old code need to pair again.
 
-## Start the server
+If **Start automatically when the app opens or the ignition turns on** is enabled, the connection restarts next time. Turn this off to start it manually.
 
-1. Open the FrostNav app.
-2. Touch "Transfer" in the side menu. On the home panel, touch the "Transfer" shortcut. The "Phone" status on the vehicle card also opens this screen.
-3. Touch "▶ Start Web Server".
-4. Read the address on the screen. It looks like `http://192.168.1.20:7462`. The port number is always `7462`.
-5. A QR code also shows on the screen.
+The following steps cover the browser page. Use **TR** or **EN** to change the page language.
 
-## Open the page on your device
-
-1. Option A: Scan the QR code with your phone.
-2. Option B: Type the address in the browser of your device.
-3. The page "FrostNav - Web management" opens.
-4. To change the language, touch "TR" or "EN" on the page.
-
-## Section: Files
+## Files
 
 Use this section to send files to the car and to manage apps.
 
@@ -38,7 +29,9 @@ Use this section to send files to the car and to manage apps.
 - **Installed apps:** This list shows the apps on the car. Touch "Open" to start an app. Touch "Delete" to remove an app. FrostNav shows "Locked". You cannot remove it.
 - Touch "Refresh" to update a list.
 
-## Section: Open link
+Find uploaded files under [Files → Downloads](./files.mdx) in the car.
+
+## Open link
 
 1. Type a link in the "Link" box. Example: a web site or a share link.
 2. Touch "Open on vehicle".
@@ -50,7 +43,7 @@ The server accepts http and https links, `geo`, and `google.navigation`. The ser
 
 :::
 
-## Section: Keyboard
+## Keyboard
 
 Use this section to type on the car screen with your phone or PC keyboard.
 
@@ -65,11 +58,9 @@ Use this section to type on the car screen with your phone or PC keyboard.
 ## Stop the server
 
 1. Go back to the "Transfer" screen.
-2. Touch "■ Stop Web Server". The status changes to "Server stopped".
+2. Tap **Stop connection** and check for **Connection off**.
 
 :::warning
-
-WARNING:
 
 The web page has no password. When the server is on, each device on the same network can use the address. Stop the server when you finish.
 

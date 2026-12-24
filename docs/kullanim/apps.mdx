@@ -1,128 +1,58 @@
 ---
-title: "Uygulama Yönetimi"
+title: "Uygulamalar"
 sidebar_position: 4
-description: "FrostNav Uygulama Yönetimi: uygulama kurma, güncelleme, açma, kaldırma, Sunucu ve Yerel mod, indirilen dosyalar ve Tümünü Sil."
+description: "Mağaza ve Topluluk listelerinden uygulama kurun, güncellemeleri bulun, izinleri yönetin ve indirilen dosyaları temizleyin."
 ---
 
-Bu ekranla araçtaki uygulamaları kurar, güncellersiniz, açarsınız ve kaldırırsınız.
+Sol menüden **Uygulamalar**'ı açın. Yapmak istediğiniz işleme göre üstteki sekmelerden birini seçin.
 
-:::warning
+| Sekme | Ne zaman kullanılır? |
+|---|---|
+| **Mağaza** | FrostNav listesinden uygulama kurmak veya **Güncellemeler** bölümünü kontrol etmek için. İnternet gerekir. |
+| **Topluluk** | Mağaza dışındaki uygulamalara bakmak için. İnternet gerekir. |
+| **Kurulu** | Araçtaki uygulamaları açmak, izinlerini görmek veya kaldırmak için. İnternet gerekmez. Sistem uygulamaları ve FrostNav bu listede görünmez. |
 
-UYARI:
+:::warning Topluluk uygulamaları
 
-Kurduğunuz veya kaldırdığınız uygulamalardan siz sorumlusunuz. Geliştirici bu uygulamalardan sorumlu değildir.
+Bu uygulamalar aracınızda test edilmemiştir. **Ayrıntılar** ile uyarıyı okuyun. Yalnızca kaynağına güvendiğiniz bir uygulama için **Anladım, kur** seçeneğini kullanın.
 
 :::
 
-## Ekranı açın
+## Uygulama kurun
 
-1. FrostNav uygulamasını açın.
-2. Sol menüde "Uygulamalar" öğesine dokunun. Ana panelde "Uygulamalar" kısayoluna dokunun.
-3. İlk açılışta bir pencere sorumluluk uyarısını gösterir. Devam etmek için "Kabul Ediyorum" düğmesine dokunun.
-
-## Ekranın üstündeki simgeler
-
-| Simge | Ne yapar? |
-|---|---|
-| Yenile | Listeyi tekrar yükler. |
-| Klasör | İndirilen dosyalar listesini açar. |
-| Sunucu / Yerel düğmesi | Liste modunu değiştirir. Geçmek için düğmeye dokunun. |
-| Üç nokta (⋮) | "Diğer seçenekler" menüsünü açar. Menüde "Tümünü Sil" vardır. |
-
-## Sunucu modu ve Yerel mod
-
-Mod düğmesi aktif modu gösterir. Diğer moda geçmek için düğmeye dokunun.
-
-|  | Sunucu modu (web simgesi) | Yerel mod (telefon simgesi) |
-|---|---|---|
-| Liste kaynağı | FrostNav sunucusundaki (`frostnav.com`) uygulama listesi. | Araçta zaten kurulu olan uygulamalar. |
-| İnternet | Gerekli. | Gerekli değil. |
-| Kullanım amacı | Uygulama kurmak ve güncellemek. | Araçtaki uygulamaları açmak ve kaldırmak. |
-| Düğmeler | KUR, GÜNCELLE, AÇ, KALDIR, KİLİTLİ | AÇ, KALDIR |
-
-Yerel modda liste sistem uygulamalarını ve FrostNav'ı göstermez.
-
-### Mod değiştirin
-
-1. Ekranın üstündeki mod düğmesini bulun. Düğmede "Sunucu" veya "Yerel" yazar.
-2. Düğmeye dokunun.
-3. Liste değişir. Düğme yazısı değişir.
-
-Sunucuya ulaşılamazsa ekranda "Sunucuya ulaşılamıyor. Otomatik yenileniyor…" yazar. Ağ geri gelince uygulama tekrar dener.
-
-## Uygulama kurun (Sunucu modu)
-
-1. Wi-Fi'nin açık ve bağlı olduğundan emin olun. Bkz. [Wi-Fi ekranı](./wifi.mdx).
-2. Modu "Sunucu" yapın.
-3. Uygulamayı bulun. Durumda "Kurulu değil" yazar.
-4. "KUR" düğmesine dokunun.
-5. Bekleyin. Ekranda önce "İndiriliyor…", sonra "Kuruluyor…" yazar.
-6. "Uygulama kuruldu!" mesajı görününce uygulama hazırdır. Düğme "AÇ" olur.
-
-Aynı uygulamanın indirilmiş dosyası araçtaysa düğme "YERELDEN KUR" olur. Durum "İndirilmiş dosya kullanılacak" yazar. Kurulum indirmeyi atlar.
-
-### Ortak paket
-
-Bazı uygulamalar başka bir paket ister. "Ortak paket" penceresi açılır.
-
-- **Eksikleri de kur:** Bu uygulamayı ve gerekli paketi kurar.
-- **Sadece bunu kur:** Yalnızca seçtiğiniz uygulamayı kurar. Gerekli paketi sonra ayrı kurabilirsiniz.
+1. Aracı [Wi-Fi’ye bağlayın](./wifi.mdx). Liste yüklenmezse bağlantıyı kontrol edip yenileme simgesine dokunun.
+2. **Mağaza**'da uygulamanın kartını bulun ve **KUR**'a dokunun. **YERELDEN KUR** görünüyorsa araçtaki indirilmiş dosya kullanılır.
+3. **Ortak paket** penceresi açılırsa **Eksikleri de kur** gerekli paketi de yükler. **Sadece bunu kur** seçeneğiyle eksik paketi daha sonra kurabilirsiniz.
+4. Kurulum bitince **AÇ**'a dokunun. Harita kuruyorsanız [Google Maps](../uygulamalar/google-maps.mdx) veya [Yandex Maps](../uygulamalar/yandex-maps.mdx) adımlarını izleyin.
 
 ## Uygulamayı güncelleyin
 
-1. Modu "Sunucu" yapın.
-2. Yeni sürüm varsa düğmede "GÜNCELLE" yazar.
-3. "GÜNCELLE" düğmesine dokunun. Kurulumun bitmesini bekleyin.
+**Mağaza → Güncellemeler** bölümünde mevcut sürümü ve yeni sürümü karşılaştırın. İlgili kartta **GÜNCELLE**'ye dokunun.
 
-FrostNav'ı da aynı yerden güncellersiniz. Güncelleme sırasında uygulama kapanır. Kameralar ve açık Kamera 360 kaydı önce otomatik durur. "Kamera 360 durdurulacak" penceresi çıkarsa devam edin. Sürümünüzü [Ayarlar](./settings.mdx) ekranındaki Uygulama Hakkında bölümünde görürsünüz.
+FrostNav'ın kendi sürümünü [Hakkında](./settings.mdx#hakkinda) ekranında görebilirsiniz. Buradaki **Güncelle** düğmesi Uygulamalar ekranını açar. FrostNav güncellenirken uygulama kapanır. Kamera 360 kullanıyorsanız önce kaydı durdurun. Güncelleme sırasında açık kameraların ve kaydın durdurulacağına ilişkin bir onay çıkabilir.
 
-## Uygulamayı açın
+## İzinleri kontrol edin
 
-1. Uygulamayı listede bulun. Durumda "Kurulu • v" ve sürüm yazar.
-2. "AÇ" düğmesine dokunun.
+**Kurulu** sekmesinde uygulamanın kartındaki **İzinler**'e dokunun. **Araçtan verilebilir** bölümünde yalnızca ihtiyacınız olan izinleri açın. **Bilgisayar + USB gerekir** altındakiler bu ekrandan değiştirilemez.
 
-## Uygulamayı kaldırın
+## İndirilen dosyaları yönetin
 
-1. Uygulamayı listede bulun.
-2. "KALDIR" düğmesine dokunun.
-3. "Uygulamayı Kaldır" penceresinde "Evet" düğmesine dokunun.
-4. Bir sistem penceresi açılırsa kaldırmayı onaylayın.
+Üstteki **İndirilen dosyalar** düğmesi dosya sayısını, boyutları ve klasörleri gösterir. Bir APK için **Kur**, tek bir dosya için **Sil** seçeneğini kullanın. Bu penceredeki **Tümünü Sil** indirilen dosyaları temizler. Kurulu uygulamalar araçta kalır.
 
-FrostNav "KİLİTLİ" görünür. Bu listede onu kaldıramazsınız.
+Kendi APK dosyanızı [Aktar](./web-server.mdx) ile gönderip **Dosyalar → İndirilenler** bölümünden yükleyebilirsiniz. USB'den yükleme adımları için [Dosyalar](./files.mdx) rehberine bakın.
 
-## Tüm uygulamaları tek seferde kaldırın (Tümünü Sil)
+## Uygulama kaldırın
 
-1. Üç noktaya (⋮) dokunun.
-2. "Tümünü Sil" öğesine dokunun.
-3. Onaylamak için "Sil" düğmesine dokunun.
-4. "Sıfırlama Seçeneği" penceresinde bir seçenek seçin:
+Tek bir uygulamayı kaldırmak için **Kurulu** sekmesinde karttaki **Kaldır** düğmesine dokunun. Uygulama adını kontrol edip onaylayın. Araç ayrıca sistem onayı isteyebilir.
 
-   - **Yüklü Uygulamaları Kaldır:** Sizin kurduğunuz tüm uygulamaları kaldırır. FrostNav kalır.
-   - **Yüklü Uygulamaları ve Bu Uygulamayı Kaldır:** Sizin kurduğunuz tüm uygulamaları ve FrostNav'ı kaldırır.
-   - **İptal:** Hiçbir şey yapmaz.
-5. "Sıfırlama Onayı" penceresini okuyun. Pencere kaldırılacak uygulama sayısını gösterir. Uygulama `/data/local/tmp` klasöründeki bağlı APK dosyalarını da siler.
-6. Onaylayın. Sistem her uygulama için bir kez onay isteyebilir.
+:::warning Toplu kaldırma ve FrostNav’ı silme
 
-:::warning
+Üstteki **Silme işlemleri** düğmesi toplu kaldırma seçeneklerini açar. Onay ekranında uygulama sayısını ve silinecek bağlı APK dosyalarını kontrol edin.
 
-UYARI:
+- **Yüklü Uygulamaları Kaldır** sonradan yüklenen uygulamaları kaldırır. FrostNav kalır.
+- **Yüklü Uygulamaları ve Bu Uygulamayı Kaldır** FrostNav'ı da kaldırır.
+- Üstteki ayrı **Kendini sil** düğmesi yalnızca FrostNav'ı kaldırır.
 
-"Yüklü Uygulamaları ve Bu Uygulamayı Kaldır" seçeneğini seçerseniz FrostNav'ı kullanmak için tekrar kurmalısınız.
+FrostNav'ı kaldırırsanız tekrar kullanmak için [yeniden kurmanız](../kurulum/index.mdx) gerekir. Uygulamaları geçici olarak gizlemek için [Servis modu](./service-mode.mdx) rehberine bakın.
 
 :::
-
-## İndirilen dosyalar
-
-1. Klasör simgesine dokunun.
-2. Pencere dosya sayısını ve toplam boyutu gösterir. Pencerede İndirilenler klasörü ve Önbellek klasörü de görünür.
-3. Her dosyanın boyutu görünür. APK dosyasını kurmak için "Kur" düğmesine dokunun. Dosyayı silmek için "Sil" düğmesine dokunun.
-4. Tüm indirilen dosyaları silmek için "Tümünü Sil" düğmesine dokunun.
-
-## Kendi APK dosyanızı kurun
-
-1. [Web sunucusunu](./web-server.mdx) başlatın.
-2. Web sayfasındaki "Dosyalar" bölümünde APK dosyasını yükleyin.
-3. Araçta klasör simgesine dokunun.
-4. APK dosyasının yanındaki "Kur" düğmesine dokunun.
-
-Web sayfasındaki "Yüklenen dosyalar" listesinde de dosya için "Kur" düğmesine dokunabilirsiniz.

@@ -1,10 +1,10 @@
 ---
 title: "Settings"
 sidebar_position: 9
-description: "FrostNav settings: full-screen home, on-screen back button, theme, background running, language, vehicle image, and technical details."
+description: "Edit the FrostNav menu, choose startup settings and check versions and permissions in About."
 ---
 
-This page explains each setting and what happens when you turn it on or off.
+To run the initial setup again, see [Setup Assistant](./setup.mdx).
 
 ## Open the screen
 
@@ -84,23 +84,17 @@ This bar needs the overlay permission. The installer grants it.
 
 ## Edit menu {#menuyu-duzenle}
 
-The first time FrostNav opens, it asks what you want to use. The sections you pick appear in the side menu.
-Apps, Wi-Fi, Transfer and Settings are always shown. This choice turns no setting off; it only simplifies the menu.
+If a section is missing, open **Settings → Edit menu**, enable it and tap **Save menu**. Hiding a section keeps its settings. To stop an automation, turn it off in its own section.
 
-| Card | Adds to the menu |
+**Always visible** includes Wi-Fi, Apps, Transfer, Instrument display, Drive Memory, Home screen and Settings.
+
+| Group | Sections you can choose individually |
 |---|---|
-| Custom Car Launcher | [Full-screen home](./launcher-mode.mdx) |
-| Maps and cluster | [Instrument display](./projection.mdx), [Split screen](./split-screen.mdx) |
-| Music and sound | [Sound settings](./equalizer.mdx) |
-| Welcome | [Welcome](./welcome-sound.mdx) |
-| Automation | [Automation](./automation.mdx), [Sunroof](./sunroof.mdx) |
-| Memory mode | [Drive Memory](./memory-mode.mdx) |
-| Camera and safety | [Camera 360](./camera-360.mdx), [Face recognition](./face-recognition.mdx) |
-| Technical | [Vehicle information](./vehicle-info.mdx) |
+| Display and sound | [Split Screen](./split-screen.mdx), [Sound settings](./equalizer.mdx), [Welcome](./welcome-sound.mdx) and [Wallpaper](./wallpaper.mdx) on supported screens |
+| Vehicle and automation | [Vehicle information](./vehicle-info.mdx), [Climate automation](./automation.mdx), [Sunroof Auto](./sunroof.mdx), [Drive Automation](./drive-automation.mdx) |
+| Other sections | [Camera 360](./camera-360.mdx), [Face Recognition](./face-recognition.mdx), [Files](./files.mdx), [About](#hakkinda) |
 
-"Skip, show everything" turns on every section. If you picked the launcher card, you are then asked whether the car's home button should open the FrostNav home screen.
-
-To change the choice later, tap **Settings > Edit menu**.
+To review your language, maps, vehicle model and startup preferences together, use **Setup Assistant → Run setup again**. See the [Setup Assistant guide](./setup.mdx).
 
 ## iFlytek restart-loop fix {#iflytek-dongu}
 
@@ -150,9 +144,13 @@ The car's home screen restarts for a moment; system icons and their positions st
 Hides the apps you installed and FrostNav before a service visit, without uninstalling them. The apps come back when you plug in a USB drive with your password.
 See [Service mode](./service-mode.mdx) for the steps.
 
-## Technical details
+## About {#hakkinda}
 
-Touch "Show technical details". While it is open, the same button says "Hide technical details".
+Open **About** in the side menu. If it is missing, add it under [Other sections](#menuyu-duzenle).
+
+- The version card shows your installed version and update status. **Update** opens [Apps](./apps.mdx).
+- **What's new** shows recent changes. Tap **All release notes** for earlier versions.
+- If the contributors list fails to load, check your connection and tap **Refresh**.
 
 ### App permissions
 
@@ -163,9 +161,3 @@ Touch "Show technical details". While it is open, the same button says "Hide tec
 - Amber: only the permission flag was read.
 
 This test does not write system settings, delete packages, open the camera, or change Wi-Fi.
-
-### About
-
-- **Version:** Shows the current version and the latest version.
-- **Install:** Shows that the app can be installed for free from `https://frostnav.com`.
-- **Release notes:** Shows the changes in each version.
