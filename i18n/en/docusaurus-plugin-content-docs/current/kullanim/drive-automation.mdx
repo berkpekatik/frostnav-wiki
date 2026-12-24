@@ -1,0 +1,36 @@
+---
+title: "Drive Automation"
+sidebar_position: 6.5
+description: "Choose drive modes by speed, set return thresholds and countdowns, and understand when Drive Memory applies."
+---
+
+Use [Drive Memory](./memory-mode.mdx) to start in the same mode each time. Turn on **Drive Automation** to switch between Eco, Normal and Sport as your speed changes. While automation is on, the mode cards in Drive Memory are dimmed and the saved startup mode is skipped.
+
+## Create a profile
+
+1. While parked, open **Drive Automation**. If it is missing, add it under [Settings → Edit menu](./settings.mdx#menuyu-duzenle).
+2. Choose a profile or tap **+ New**. The first range starts at 0 km/h. Use **+ Add rule** to define up to six ranges per profile.
+3. Tap a rule card to cycle through the modes. Choose **Free** to leave the mode up to the driver in that range.
+4. Use **−** and **+** on the card to change the threshold in 5 km/h steps. Tap **↓** on the speed bar to set the return speed. **No return** disables the automatic switch back at that threshold.
+5. Turn on the switch at the top. If you edit the rules while the ignition is on, the current mode stays active until you cross a threshold.
+
+### Why are there two speeds?
+
+For example, set the first card to **Eco**, the second to **60 km/h · Normal** and the return speed to **below 55 km/h**. The switch to Normal starts at 60 km/h. Once in Normal, slowing to 58 km/h keeps you in Normal. The speed has to drop below 55 km/h to switch back to Eco. Automatic changes are at least 15 seconds apart.
+
+## Set up the notice
+
+- **Notice before switching** defaults to 3 seconds. Choose 1–10 seconds to get a countdown. **Cancel** skips that change. The countdown stops automatically if the speed condition no longer holds.
+- **0 seconds** hides the notice. Speed must stay in the higher range for 2 seconds to switch up or below the return threshold for 5 seconds to switch back.
+- Tap one of nine spots under **Notice card position** for a 3-second preview. Leave gauges and warnings visible.
+- **Close the car's drive mode screen** dismisses the full-screen animation that appears when the mode changes. It may flash briefly.
+
+## Why did the mode stay the same?
+
+| Status | What it means |
+|---|---|
+| Waiting for ignition | Automation is waiting for the vehicle to start. Check [Run in the background](./settings.mdx). |
+| Changed manually, automation paused | A manual change pauses automation until the next ignition cycle. In a Free range you can select Eco, Normal or Sport. Terrain modes always pause automation. |
+| Vehicle rejected the change | The vehicle stayed in the previous mode after a retry. Check that the vehicle supports the selected mode. |
+
+To use a fixed startup mode again, turn off **Drive Automation** and check your [Drive Memory](./memory-mode.mdx) selection.

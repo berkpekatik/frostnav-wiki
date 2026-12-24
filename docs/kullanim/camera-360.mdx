@@ -39,14 +39,12 @@ Yapılan işlemler kullanıcının sorumluluğundadır.
 
 CarPlay veya Android Auto açıkken kayıt alacaksanız çözünürlüğü düşük tutun. Ekran yine kasarsa bu ikisi açıkken kayıt almayın.
 
-### Kamera kaydı araca zarar verir mi? {#araca-etkisi}
+### Kamera ne zaman çalışır? {#araca-etkisi}
 
-Hayır. Kayıt, aracın kendi kamera sisteminden görüntüyü alıp belleğe yazar:
+Kayıt, aracın kameralarından aldığı görüntüyü seçtiğiniz depolama alanına yazar. Canlı önizleme, kayıt, sinyal kamerası ve park fotoğrafı kameraları kullanabilir.
 
-- Araca ya da vitese komut gönderilmez, kamera yazılımı değiştirilmez, serviste görünen kalıcı bir arıza kodu oluşmaz.
-- Kameralar kendiliğinden açılmaz. Canlı önizlemeyi veya kaydı siz başlatmadıkça kamera kullanılmaz.
-- Otomatik kayıt, sinyal kamerası ve park fotoğrafı varsayılan olarak kapalıdır. Otomatik kayıt yalnızca siz açarsanız ve kontak açıkken çalışır.
-- Kayıtlarda balıkgözü görüntü normaldir. "Düzeltme" yalnızca canlı önizlemede uygulanır.
+- Otomatik kayıt, sinyal kamerası ve park fotoğrafı varsayılan olarak kapalıdır. Otomatik kayıt için seçeneği açmanız ve kontağın açık olması gerekir.
+- Canlı önizlemedeki düzeltme kaydı etkilemez. Video için [Kayıtta düz görünüm](#gelismis-ayarlar) seçeneği vardır.
 
 ## Kayıt açıkken bunlara dikkat edin {#kayit-acikken}
 
@@ -87,12 +85,13 @@ Ekrandaki "Bu alanla yaklaşık … kayıt yapılabilir" satırı sizin belleği
 1. FrostNav uygulamasını açın.
 2. Sol menüde "Kamera 360" öğesine dokunun.
 3. İlk açılışta erken erişim uyarısı çıkar. Okuyun ve devam etmek için "Kabul Ediyorum" düğmesine dokunun. Uyarı bir kez sorulur.
-4. Ekran "Bir mod seçin" der. Dört kart ve altında sinyal kamerası ayarı vardır.
+4. **Bir mod seçin** ekranında yapmak istediğiniz işlemi seçin.
 
 | Kart | Ne yapar? |
 |---|---|
 | Canlı Önizleme | Dört kamerayı canlı izler. |
-| USB Kayıt | Dört kamerayı USB belleğe MP4 olarak kaydeder. |
+| USB Kayıt | Seçili düzende USB belleğe MP4 kaydeder. |
+| [Gelişmiş Ayarlar](#gelismis-ayarlar) | Kamera seçimini, kayıt düzenini ve yer açma ayarlarını değiştirir. |
 | Araç İçi Kayıt | Kontak açılınca araç içi depoya otomatik kaydeder. |
 | İzleme Ekranı | Klipleri oynatır, USB'ye aktarır veya siler. |
 
@@ -116,7 +115,7 @@ Sinyal yoksa ekran "Sinyal yok · yeniden deneniyor" yazar. Aracın kendi kamera
 3. "Kayıt Ayarları" bölümünde "Çözünürlük" seçin: HD (1280×800, en yüksek ayrıntı), 960×600 (dengeli) veya 640×400 (en küçük dosya).
 4. "Kaydı Başlat" kaydı başlatır. "Kaydı Durdur" kaydı bitirir.
 
-Dört kamera tek bir mozaik MP4 dosyasına yazılır. Dosyalar bellekteki uygulama klasörüne 3 dakikalık klipler halinde kaydedilir.
+USB kayıtları üçer dakikalık klipler halinde kaydedilir. Dosya sayısı seçtiğiniz düzene bağlıdır.
 
 ### Kontakla otomatik USB kayıt
 
@@ -125,6 +124,25 @@ Dört kamera tek bir mozaik MP4 dosyasına yazılır. Dosyalar bellekteki uygula
 3. Bellek doldukça en eski klipler silinir. Silinecek klip kalmazsa durum "USB dolu" olur ve kayıt durur.
 
 "Kaydı Durdur" ile otomatik kaydı durdurursanız o sürüş boyunca yeniden başlamaz. Bir sonraki kontakta tekrar başlar.
+
+## Gelişmiş Ayarlar {#gelismis-ayarlar}
+
+Yalnızca ön kamerayı kaydetmek için **Kamera 360 → Gelişmiş Ayarlar → USB kayıt düzeni → Ayrı dosyalar** yolunu izleyin. **Kaydedilecek kameralar** bölümünde yalnızca **Ön** seçili kalsın. **USB Kayıt** ekranına dönüp kaydı başlatın.
+
+Kayıt sürerken kayıt ayarları kilitlenir. Düzeni değiştirmeden önce kaydı durdurun. Yer açma ayarlarını kayıt sırasında da değiştirebilirsiniz.
+
+| Ayar | Ne zaman kullanılır? |
+|---|---|
+| Tek tuval | Dört açı tek MP4 dosyasında görünür. Yukarıdaki [alan tablosu](#usb-bellek) bu düzen içindir. |
+| Ayrı dosyalar | Seçtiğiniz her kamera kendi MP4 dosyasına kaydedilir. Örneğin HD'de ön ve arka birlikte dakikada yaklaşık 120 MB kullanır. |
+| Kayıt kare hızı | 15 fps işlemciyi daha az yorar. 25 fps daha akıcıdır ancak navigasyonla birlikte takılma olabilir. |
+| Kayıt işleme | CPU görüntüyü işlemcide hazırlar. GPU ekranla aynı grafik birimini kullanır. GPU başlatılamazsa CPU devreye girer. |
+| Kayıtta düz görünüm | Balıkgözü etkisini azaltır. GPU gerektirir ve bir sonraki kayıtta uygulanır. |
+| Kamera hızlı okuma | Değiştirince kameralar yeniden başlar. Görüntü bozulursa kapalı bırakın. |
+
+### Ne kadar kayıt silinir?
+
+USB ve araç içi depolama için ayrı seçim yapın. **Klip klip** yalnızca ihtiyaç oldukça en eski klipleri siler. **10, 20 veya 30 dakika** seçerseniz uygulama o kadar yeni kayda yer açmak için birden fazla eski klibi silebilir. Tek seferde hedeflenen alan, USB kapasitesinin veya araç içi kayıt alanının yarısıyla sınırlıdır. Saklamak istediğiniz klipleri önce [dışa aktarın](#izleme-ekrani).
 
 ## Araç İçi Kayıt {#arac-ici-kayit}
 
@@ -143,7 +161,7 @@ Dört kamera tek mozaik dosyaya, 960×600 çözünürlükte, 3 dakikalık kliple
 
 - Cihazda her zaman en az 2 GB boş alan bırakılır.
 - Kayıt alanı = boş alan + klipler − 2 GB. Ekrandaki çubuk klipleri, diğer dosyaları, 2 GB rezervi ve kayda açık alanı gösterir.
-- Boş alan 2 GB rezerve yaklaşınca en eski klip silinir. Yer açılınca silme durur. Klipler tarihe göre silinmez.
+- Boş alan 2 GB rezerve yaklaşınca [yer açma ayarına](#gelismis-ayarlar) göre en eski klipler silinir.
 - Araç içi depo sınırlıdır. Saklamak istediğiniz klipleri [İzleme Ekranı](#izleme-ekrani) ile USB'ye aktarın.
 
 Otomatik kayıt için [Ayarlar](./settings.mdx) ekranında "Arka planda çalış" seçeneğini Açık tutun.

@@ -89,9 +89,24 @@ Bildirim erişimi kapalıysa uygulama "Önce FrostNav için bildirim erişimini 
 
 ## Yandex → Cluster
 
+Yüklü Yandex Maps sürümü ayrı bir gösterge görünümü sunuyorsa FrostNav onu açar. Haritanın göstergeye yansıtılmasıyla aşağıdaki yönlendirme kartı ayrı ayarlardır.
+
 - **Açık:** Uygulama Yandex Haritalar yönlendirmesini okur. Yönlendirme sırasında gösterge panelinde manevra ve ETA kartını gösterir. Ana ekranın sol çeyreğini kapatmaz.
 - **Kapalı:** Gösterge paneli navigasyon özeti kapalıdır.
 
 FrostNav erişilebilirlik servisi açık olmalıdır. Kapalıysa uygulama "Önce FrostNav erişilebilirlik servisini açın" mesajını gösterir.
 
 "Yandex kart konumu" Google Maps kartıyla aynı sürgüleri kullanır: Yatay (X), Dikey (Y), Boyut ve Sıfırla. Kart tasarımı için burada da aynı üç seçenek vardır.
+
+## Ön cam HUD yönlendirmesi {#hud}
+
+Aracınızda ön cama bilgi yansıtan yerleşik HUD varsa **Gösterge ekranı → Ön cam HUD yönlendirmesi** bölümünden dönüş bilgisi gönderebilirsiniz. Araç HUD donanımı olmadığını bildirdiğinde bu kart gizlenir.
+
+1. **Yönlendirmeyi HUD’da göster** anahtarını açın. **Bildirim erişimini aç** ile FrostNav'a izin verin.
+2. **Navigasyon kaynağı** olarak Google Maps, Yandex Maps / Navigator veya **Otomatik** seçin. Otomatik seçim en son güncellenen etkin rotayı izler.
+3. Araç park halindeyken **Yerleşik HUD’da 10 saniyelik test** düğmesine dokunun. Bilginin konumunu ve görünümünü araç belirler.
+4. Testten sonra haritada yol tarifi başlatın. Yandex Maps ön plandayken mesafe ve yol adı eksikse **Erişilebilirlik ayarlarını aç** ile FrostNav hizmetini kontrol edin. Dönüş okları rehberlik bildiriminden gelir.
+
+### Gösterge kartında dönüş oku eksikse
+
+**Launcher camı** tasarımında dönüş oku için aktif yol tarifi ve manevra bilgisi gerekir. Haritanın açık olması tek başına yeterli değildir. Google Maps veya Yandex'te rotayı başlatın ve FrostNav'ın bildirim erişimini kontrol edin. Yandex için erişilebilirlik hizmetini de kontrol edin.

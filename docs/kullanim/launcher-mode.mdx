@@ -36,19 +36,24 @@ Kapatınca Ana ekran tuşu aracın kendi ana ekranını açar.
 
 ## Ana ekranı düzenleyin
 
-:::note
+Araç dururken üst çubuktaki kaleme dokunun. **Park düzeni** veya **Sürüş düzeni** seçimini kontrol edin. Araç hareket ederken düzenleme açılamaz.
 
-Düzenleme yalnızca araç dururken açılır. Araç hareket ediyorsa ekran "Düzenleme yalnızca araç dururken" yazar.
+| Yapmak istediğiniz | Hareket |
+|---|---|
+| Kart eklemek | Boş alana dokunun ve listeden bir widget seçin. |
+| Yerini değiştirmek | Kartı tutup istediğiniz yere sürükleyin. |
+| Boyutunu değiştirmek | Sağ alt köşedeki tutamacı sürükleyin. |
+| Başka bir kart seçmek | Mevcut widget'a dokunup yenisini seçin. |
+| Kaldırmak | Sol üst köşedeki **×** işaretine dokunun. |
 
-:::
+**Buraya sığmıyor** yazıyorsa komşu kartı küçültün veya başka bir boşluk seçin. Bitince **Bitti**'ye dokunun. **Varsayılan**, düzenlediğiniz yerleşimi sıfırlar.
 
-1. Üst çubukta kalem simgesine dokunun. Düzenleme açılır.
-2. Değiştirmek istediğiniz alana dokunun. Ekran "Değiştirmek için bir alana dokun" yazar.
-3. Listeden bir widget seçin. Ekranda olan widget'lar soluk görünür.
-4. Alanı boşaltmak için "Kaldır" düğmesine dokunun.
-5. Bitince "Bitti" düğmesine dokunun.
+### Araç görünümünü ayarlayın
 
-Düzenleme ekranında "Park düzeni" ve "Sürüş düzeni" arasında geçebilirsiniz. "Varsayılan" düğmesi açık olan düzeni başa döndürür. Değişiklikleriniz kaybolur.
+**Ana ekran → Araç modeli** ile ekranda çizilecek aracı seçin. Listede Tiggo 7, Tiggo 7 Pro Max, Tiggo 8, Tiggo 8 Pro Max, Jaecoo 7 ve Omoda 5 bulunur. Desteklenen modellerde **3D** ve **2D** arasında geçiş yapabilirsiniz. Araç görünümünü kaldırdıysanız düzenlemede boş alana dokunup **3D araç** öğesini seçin.
+
+- **Araç plakası** görünüyorsa plakayı girip kaydedin. Silmek için **Sıfırla**'ya dokunun.
+- **Araç ışıkları** ve **Far ışık hüzmesi**, 3D modelin aydınlatmasını değiştirir. **Araç durumu** seçiliyken model aracın ışıklarını takip eder.
 
 ## Widget'lar
 
@@ -64,7 +69,15 @@ Düzenleme ekranında "Park düzeni" ve "Sürüş düzeni" arasında geçebilirs
 
 Aracınızda bir veri yoksa ilgili widget o veriyi gösteremez. Hangi widget'a veri geldiğini [Veri Kontrolü](./settings.mdx#veri-kontrolu) ile görebilirsiniz.
 
-### Navigasyon: Ev ve İş {#ev-is}
+### Yolculuk A ve B
+
+**Yolculuk** kartında yana kaydırın veya sayfa simgesine dokunun. **A** çalıştırmadan bu yana, **B** son sıfırlamadan bu yana gelen verileri gösterir. Yalnızca A sayfasını görmek için **Yolculuk A** widget'ını ekleyin. Gösterilen değerler aracın sağladığı verilere bağlıdır.
+
+**USB kayıt** widget'ı ile [Kamera 360](./camera-360.mdx#usb-kayit) kaydını elle başlatıp durdurabilirsiniz.
+
+### Navigasyon için Ev ve İş {#ev-is}
+
+Konumları [telefonunuzdan da ayarlayabilirsiniz](./mobile.mdx#arac).
 
 Navigasyon widget'ında "Ev" ve "İş" düğmeleri vardır.
 
@@ -102,7 +115,8 @@ Sol menüde "Ana ekran" öğesine dokunun. Bu ayarları değiştirmek için "Tam
 | Spor modu (deneysel) | Açıkken araç Spor modundayken kronograf ekranı açılır. Varsayılan olarak kapalıdır. |
 | Alt çubuk | Orijinal: aracın çubuğu görünür. FrostNav: ana ekranın kendi çubuğu gelir. Gizli: çubuk yoktur, widget'lar tüm yüksekliği kullanır. |
 | Klima derece hesabı | Çoğu araçta "Yarım derece" doğrudur. Klima HI yerine 23,5'te kalıyorsa "Tam derece" seçin. |
-| Araç ekranı | Otomatik, Tiggo 7, Tiggo 8 veya Jaecoo. Otomatik ekran boyutundan seçer. Tiggo 7 12×6, Tiggo 8 12×8 ızgara kullanır; Jaecoo dikey ekrandır (araç üstte, altında dört kart). Her birinin düzeni ayrıdır. Değişiklik ana ekranın bir sonraki açılışında uygulanır. |
+| Ekran tipi | Otomatik seçimi ekran boyutuna göre yapar. Gerekirse Birleşik ekran, Orta ekran veya Dikey ekran seçin. Her tipin yerleşimi ayrıdır. Değişiklik ana ekran yeniden açılınca uygulanır. |
+| Koltuk komutunda klimayı uyandır | Koltuk ısıtma, havalandırma veya direksiyon ısıtma düğmeleri yanıt vermiyorsa deneyin. Bazı araçlarda klima paneli açılabilir. |
 | Klima hava tuşları | Açıkken FrostNav alt çubuğunda fanın yanında yüze, ayağa, cama üfleme ve iç hava sirkülasyonu tuşları görünür. Kapalıyken çubukta yalnız sıcaklık ve fan olur. |
 | Home tuşu | FrostNav: aracın home tuşu FrostNav ana ekranına döner; ana ekrandayken basarsanız aracın kendi ana ekranı açılır. Araç: home tuşu hep aracın ana ekranını açar. |
 | Başlangıç tipi | En erken: ana ekran araç açılırken uygulama hazır olur olmaz gelir. Araç güç alınca: araç güç bilgisi okununca gelir. |

@@ -122,10 +122,9 @@ FrostNav'da bunu kapatan bir ayar yoktur.
 
 ### Yandex veya Google Maps nereden kurulur? Gösterge ekranına yansır mı? {#harita-kurulumu}
 
-Harita uygulamaları ayrıca kurulur: web yükleyicideki "Market uygulaması yükle" seçeneğiyle ya da
-[Uygulamalar](./kullanim/apps.mdx) ekranındaki Sunucu moduyla.
+Haritayı ilk açılışta [Kurulum Asistanı](./kullanim/setup.mdx) ile veya daha sonra [Uygulamalar → Mağaza](./kullanim/apps.mdx) üzerinden kurabilirsiniz. Web yükleyicideki “Market uygulaması yükle” seçeneğini de kullanabilirsiniz.
 
-Yansıtmayı FrostNav'ın [Yansıtma](./kullanim/projection.mdx) ekranından açın.
+Yansıtmayı FrostNav'ın [Gösterge ekranı](./kullanim/projection.mdx) ekranından açın.
 Google Maps için bildirim erişimi açıksa gösterge kartları gelir. Yandex için FrostNav erişilebilirlik hizmeti gerekir.
 
 ### WhatsApp'tan gelen konum haritada nasıl açılır? {#whatsapp-konum}
@@ -135,8 +134,7 @@ Telefon ve araç aynı Wi‑Fi ağında olmalıdır.
 
 ### Telefondan araca dosya veya link nasıl gönderilir? {#dosya-gonderme}
 
-Telefon ve araç aynı Wi‑Fi ağında olmalıdır. [Aktar](./kullanim/web-server.mdx) ekranında sunucuyu başlatın,
-ekrandaki adresi açın ya da QR kodu okutun. Port her zaman `7462`'dir (örnek: `http://192.168.1.20:7462`).
+Telefonu araçla aynı Wi-Fi ağına bağlayın. [Aktar](./kullanim/web-server.mdx) ekranında **Bağlantıyı başlat → Tarayıcıdan bağlan** yolunu izleyin. Telefon kamerasıyla QR kodu okutun veya ekrandaki adresi tarayıcıya girin. Telefonu eşleştirecekseniz **Telefon uygulaması** sekmesindeki kodu [FrostNav Mobil](./kullanim/mobile.mdx) ile okutun.
 
 - Dosyalar aracın İndirilenler klasörüne gider. APK dosyalarında kurma düğmesi çıkar.
 - `http`, `https`, `geo` ve `google.navigation` linkleri açılır. `javascript`, `file`, `data` ve `content` linkleri engellenir.
@@ -172,12 +170,14 @@ Bağlanmak için: Wi‑Fi açıkken yenileyin, ağa dokunun, şifreyi girin ve B
 (Eco, Normal, Sport; "4x4 modlar" açıkken Snow, Mud, Offroad, Sand). Varsayılan "Hiçbiri"dir, otomatik değişiklik yapmaz.
 [Ayarlar](./kullanim/settings.mdx) ekranında "Arka planda çalış" Açık olmalıdır.
 
+Mod kartları soluksa [Sürüş Otomasyonu](./kullanim/drive-automation.mdx) açık olabilir. Hıza göre geçişler açıkken Sürüş Hafızası'ndaki başlangıç modu uygulanmaz.
+
 ### Araç kamerasıyla kayıt yapılır mı? Kayıt açıkken ekran neden kasıyor? {#kamera-kayit}
 
 Evet. [Kamera 360](./kullanim/camera-360.mdx) dört kamerayı canlı gösterir; FAT32 USB belleğe veya araç içi depoya kaydeder.
 Her modelde kamera yoktur.
 
-En yüksek çözünürlükte kayıt dakikada yaklaşık 60 MB tutar. Ekran kasıyorsa:
+HD kayıt dosya başına dakikada yaklaşık 60 MB kullanır. [Gelişmiş Ayarlar](./kullanim/camera-360.mdx#gelismis-ayarlar) bölümünde **Ayrı dosyalar** seçiliyse bu değeri kamera sayısıyla çarpın. Ekran kasıyorsa şu adımları deneyin.
 
 - Kaydı durdurun ya da 960×600 veya 640×400 çözünürlüğe geçin.
 - Sinyal kamerasında "Düz görünüm" açıksa kapatın.
