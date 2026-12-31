@@ -3,6 +3,8 @@
 Docusaurus ile yazılan kurulum ve kullanım rehberi. Yayın adresi: https://wiki.frostnav.com
 Yönetim paneli: https://wiki.frostnav.com/admin
 
+**[FrostNav kullanım videosu](https://www.youtube.com/watch?v=vSpyrIC0wdc)** · 27:22 · Türkçe sesli anlatım ve altyazı · [13 bölümden birini seçin](https://wiki.frostnav.com/kullanim/video/)
+
 ## Düzenleyiciler için
 
 1. https://wiki.frostnav.com/admin adresine gidin ve **GitHub ile giriş yapın**. Herhangi bir GitHub hesabı yeterlidir; repoya eklenmeniz gerekmez.
